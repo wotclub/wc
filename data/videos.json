@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-11-29T10:23:01.479033+00:00",
+  "updatedAt": "2026-11-29T18:52:46.334824+00:00",
   "videos": [
+    {
+      "title": "Cobra WOT - 10155 Damage!",
+      "link": "https://www.youtube.com/shorts/6GaMgd1hUkc",
+      "videoId": "6GaMgd1hUkc",
+      "published": "2026-11-29T10:55:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6GaMgd1hUkc/hqdefault.jpg"
+    },
     {
       "title": "Vz 55 WOT - 9352 Damage!",
       "link": "https://www.youtube.com/shorts/dIAevQXymyc",
@@ -77,13 +84,6 @@
       "videoId": "5hSo2RmRv40",
       "published": "2026-11-22T15:51:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/5hSo2RmRv40/hqdefault.jpg"
-    },
-    {
-      "title": "Tortoise in Airfield WOT - 9.1K Damage!",
-      "link": "https://www.youtube.com/watch?v=9Ivc5qngDSQ",
-      "videoId": "9Ivc5qngDSQ",
-      "published": "2026-11-22T13:23:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9Ivc5qngDSQ/hqdefault.jpg"
     }
   ]
 }
