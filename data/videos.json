@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-11-29T18:52:46.334824+00:00",
+  "updatedAt": "2026-11-30T01:19:55.894193+00:00",
   "videos": [
+    {
+      "title": "Pz  55 in Airfield WOT - 8.3K Damage!",
+      "link": "https://www.youtube.com/watch?v=iBq3QbhMiFk",
+      "videoId": "iBq3QbhMiFk",
+      "published": "2026-11-29T22:19:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iBq3QbhMiFk/hqdefault.jpg"
+    },
     {
       "title": "Cobra WOT - 10155 Damage!",
       "link": "https://www.youtube.com/shorts/6GaMgd1hUkc",
@@ -77,13 +84,6 @@
       "videoId": "-KjRzoK1yFk",
       "published": "2026-11-23T14:23:51+00:00",
       "thumbnail": "https://i.ytimg.com/vi/-KjRzoK1yFk/hqdefault.jpg"
-    },
-    {
-      "title": "Shugo WOT - 10945 Damage!",
-      "link": "https://www.youtube.com/shorts/5hSo2RmRv40",
-      "videoId": "5hSo2RmRv40",
-      "published": "2026-11-22T15:51:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5hSo2RmRv40/hqdefault.jpg"
     }
   ]
 }
