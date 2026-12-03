@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-02T10:56:26.775871+00:00",
+  "updatedAt": "2026-12-03T13:24:51.066656+00:00",
   "videos": [
+    {
+      "title": "Прямая трансляция пользователя WOT CLUB",
+      "link": "https://www.youtube.com/watch?v=7k5Surj3-sA",
+      "videoId": "7k5Surj3-sA",
+      "published": "2026-12-03T13:20:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7k5Surj3-sA/hqdefault.jpg"
+    },
+    {
+      "title": "Fauteur in El Halluf WOT - 10.3K Damage!",
+      "link": "https://www.youtube.com/watch?v=mtCfNavjzjM",
+      "videoId": "mtCfNavjzjM",
+      "published": "2026-12-03T11:53:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mtCfNavjzjM/hqdefault.jpg"
+    },
+    {
+      "title": "KV 2 WOT - 4680 Damage!",
+      "link": "https://www.youtube.com/shorts/qb-tUXGJN_I",
+      "videoId": "qb-tUXGJN_I",
+      "published": "2026-12-03T10:44:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qb-tUXGJN_I/hqdefault.jpg"
+    },
+    {
+      "title": "PTZ 78 in Nebelburg WOT - 11.6K Damage!",
+      "link": "https://www.youtube.com/watch?v=9cP2lXfCG4U",
+      "videoId": "9cP2lXfCG4U",
+      "published": "2026-12-02T12:39:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9cP2lXfCG4U/hqdefault.jpg"
+    },
+    {
+      "title": "FV4005 WOT - 8094 Damage!",
+      "link": "https://www.youtube.com/shorts/jmUpnGgX6Q0",
+      "videoId": "jmUpnGgX6Q0",
+      "published": "2026-12-02T12:01:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jmUpnGgX6Q0/hqdefault.jpg"
+    },
     {
       "title": "T49 WOT - 7340 Damage!",
       "link": "https://www.youtube.com/shorts/JWFIIXUbco8",
@@ -49,41 +84,6 @@
       "videoId": "bwpRxZ1l86M",
       "published": "2026-11-26T15:27:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bwpRxZ1l86M/hqdefault.jpg"
-    },
-    {
-      "title": "Hirschkäfer in Live Oaks WOT - 10K Damage!",
-      "link": "https://www.youtube.com/watch?v=YJfwHF9fL2E",
-      "videoId": "YJfwHF9fL2E",
-      "published": "2026-11-25T20:56:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YJfwHF9fL2E/hqdefault.jpg"
-    },
-    {
-      "title": "Miel in Mountain Pass WOT - 8.1K Damage!",
-      "link": "https://www.youtube.com/watch?v=4css_mUJpMg",
-      "videoId": "4css_mUJpMg",
-      "published": "2026-11-25T17:36:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4css_mUJpMg/hqdefault.jpg"
-    },
-    {
-      "title": "Foch B WOT - 9377 Damage!",
-      "link": "https://www.youtube.com/shorts/C6mHpyKjfYY",
-      "videoId": "C6mHpyKjfYY",
-      "published": "2026-11-25T15:29:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/C6mHpyKjfYY/hqdefault.jpg"
-    },
-    {
-      "title": "EBR 105 in Ensk Region WOT - 8.5K Damage!",
-      "link": "https://www.youtube.com/watch?v=5djiuIQ5CsE",
-      "videoId": "5djiuIQ5CsE",
-      "published": "2026-11-24T19:51:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5djiuIQ5CsE/hqdefault.jpg"
-    },
-    {
-      "title": "KV 2 WOT - 6154 Damage!",
-      "link": "https://www.youtube.com/shorts/L--NPMaPU8w",
-      "videoId": "L--NPMaPU8w",
-      "published": "2026-11-24T16:57:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/L--NPMaPU8w/hqdefault.jpg"
     }
   ]
 }
