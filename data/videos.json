@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-04T08:23:35.342327+00:00",
+  "updatedAt": "2026-12-04T17:26:52.406304+00:00",
   "videos": [
+    {
+      "title": "Skorpion G WOT - 6 Kills and 6213 Damage!",
+      "link": "https://www.youtube.com/shorts/nOZnkWe37OI",
+      "videoId": "nOZnkWe37OI",
+      "published": "2026-12-04T14:02:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nOZnkWe37OI/hqdefault.jpg"
+    },
     {
       "title": "Прямая трансляция пользователя WOT CLUB",
       "link": "https://www.youtube.com/watch?v=B1HoSnYvajE",
@@ -77,13 +84,6 @@
       "videoId": "yWMbyAbXmhI",
       "published": "2026-11-26T16:08:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/yWMbyAbXmhI/hqdefault.jpg"
-    },
-    {
-      "title": "FV4005 WOT - 11782 Damage!",
-      "link": "https://www.youtube.com/shorts/bwpRxZ1l86M",
-      "videoId": "bwpRxZ1l86M",
-      "published": "2026-11-26T15:27:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bwpRxZ1l86M/hqdefault.jpg"
     }
   ]
 }
