@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-05T07:44:39.414184+00:00",
+  "updatedAt": "2026-12-05T16:36:32.678435+00:00",
   "videos": [
+    {
+      "title": "🔴 World of Tanks LIVE | Рандом и эпичные бои | WOT CLUB",
+      "link": "https://www.youtube.com/watch?v=B1HoSnYvajE",
+      "videoId": "B1HoSnYvajE",
+      "published": "2026-12-03T13:55:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/B1HoSnYvajE/hqdefault.jpg"
+    },
     {
       "title": "Skorpion G WOT - 6 Kills and 6213 Damage!",
       "link": "https://www.youtube.com/shorts/nOZnkWe37OI",
       "videoId": "nOZnkWe37OI",
       "published": "2026-12-04T14:02:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/nOZnkWe37OI/hqdefault.jpg"
-    },
-    {
-      "title": "Прямая трансляция пользователя WOT CLUB",
-      "link": "https://www.youtube.com/watch?v=B1HoSnYvajE",
-      "videoId": "B1HoSnYvajE",
-      "published": "2026-12-03T13:55:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/B1HoSnYvajE/hqdefault.jpg"
     },
     {
       "title": "Fauteur in El Halluf WOT - 10.3K Damage!",
