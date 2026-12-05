@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-05T16:36:32.678435+00:00",
+  "updatedAt": "2026-12-05T22:51:05.164952+00:00",
   "videos": [
+    {
+      "title": "🔴 World of Tanks LIVE | Рандом и эпичные бои | WOT CLUB",
+      "link": "https://www.youtube.com/watch?v=lPqB5X0RxXM",
+      "videoId": "lPqB5X0RxXM",
+      "published": "2026-12-05T21:45:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lPqB5X0RxXM/hqdefault.jpg"
+    },
     {
       "title": "🔴 World of Tanks LIVE | Рандом и эпичные бои | WOT CLUB",
       "link": "https://www.youtube.com/watch?v=B1HoSnYvajE",
@@ -77,13 +84,6 @@
       "videoId": "dIAevQXymyc",
       "published": "2026-11-27T13:17:50+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dIAevQXymyc/hqdefault.jpg"
-    },
-    {
-      "title": "Contriver in Redshire WOT - 10.8K Damage!",
-      "link": "https://www.youtube.com/watch?v=yWMbyAbXmhI",
-      "videoId": "yWMbyAbXmhI",
-      "published": "2026-11-26T16:08:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yWMbyAbXmhI/hqdefault.jpg"
     }
   ]
 }
