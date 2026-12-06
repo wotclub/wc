@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-05T22:51:05.164952+00:00",
+  "updatedAt": "2026-12-06T03:56:10.207514+00:00",
   "videos": [
+    {
+      "title": "🔴 World of Tanks LIVE | Рандом и эпичные бои | WOT CLUB",
+      "link": "https://www.youtube.com/watch?v=B1HoSnYvajE",
+      "videoId": "B1HoSnYvajE",
+      "published": "2026-12-06T02:33:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/B1HoSnYvajE/hqdefault.jpg"
+    },
     {
       "title": "🔴 World of Tanks LIVE | Рандом и эпичные бои | WOT CLUB",
       "link": "https://www.youtube.com/watch?v=lPqB5X0RxXM",
       "videoId": "lPqB5X0RxXM",
       "published": "2026-12-05T21:45:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lPqB5X0RxXM/hqdefault.jpg"
-    },
-    {
-      "title": "🔴 World of Tanks LIVE | Рандом и эпичные бои | WOT CLUB",
-      "link": "https://www.youtube.com/watch?v=B1HoSnYvajE",
-      "videoId": "B1HoSnYvajE",
-      "published": "2026-12-03T13:55:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/B1HoSnYvajE/hqdefault.jpg"
     },
     {
       "title": "Skorpion G WOT - 6 Kills and 6213 Damage!",
